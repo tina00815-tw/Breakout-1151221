@@ -1,0 +1,6 @@
+{
+  "name": "琉璃破磚",
+  "description": "結合釉彩陶磚、連擊音階、爆裂連鎖與多樣道具的現代街機打磚塊遊戲。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
